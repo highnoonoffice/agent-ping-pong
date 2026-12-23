@@ -89,3 +89,5 @@ Paste the Library Prompt above into your agent, or read [SKILL.md](./SKILL.md) f
 ---
 
 [@highnoonoffice](https://github.com/highnoonoffice)
+
+More from this publisher: Multi-Agent App Design (https://www.josephvoelbel.com/multi-agent-app-design/)

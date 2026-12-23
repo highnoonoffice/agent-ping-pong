@@ -1,6 +1,6 @@
 ---
 name: ping-pong
-version: 3.1.0
+version: 3.1.1
 description: "Human clipboard relay between a Judgment agent and a Builder agent. Structured [AGENT_HANDOFF] blocks, PR review, human merge gate."
 homepage: https://github.com/highnoonoffice/agent-ping-pong
 source: https://github.com/highnoonoffice/agent-ping-pong
@@ -308,3 +308,5 @@ Teams may define their own. One historical High Noon phrase: **"Build this for C
 @version 3.0.0 — Agent-agnostic roles; short/full guidance; direct-PR default; sandbox→port moved to appendix; core gates unchanged in spirit (terminator, no secrets, human merge, single artifact, PR before default branch).
 
 @version 3.1.0 — Library Prompt redesign: copy-paste Library Prompt and guided 5-step loop at the top of SKILL.md; the six-volley relay moved into that loop unchanged; XML execution gates moved verbatim to references/execution-gates.md. Roles, block shapes, templates, and rules unchanged.
+
+More from this publisher: Multi-Agent App Design (https://www.josephvoelbel.com/multi-agent-app-design/)
